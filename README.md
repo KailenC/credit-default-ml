@@ -89,20 +89,17 @@ and run the setup cell and the **Basic fairness audit** section. It uses the
 checked-in validation predictions and reports false-positive and false-negative
 rates, group counts, and gaps at the saved cutoff.
 
+See the [fairness audit](FAIRNESS_AUDIT.md) for validation findings,
+the calibration and reweighting experiment, and proposed evaluation criteria.
+
 The original threshold-only audit used the partner's saved predictions. Its
 results are preserved in the [original findings memo in Git history](https://github.com/KailenC/credit-default-ml/blob/3e3ad27e468a6b49aa45d80f3456455ae93950be/FAIRNESS_FINDINGS.md).
 The notebook audits the newer random forest without demographic inputs.
 
 ## Improve models after the fairness audit
 
-See [FAIRNESS_POLICY.md](FAIRNESS_POLICY.md) for proposed project acceptance
-criteria, group definitions, uncertainty checks, and the model selection rule.
-The experiment below does not yet implement the full policy.
-
-The completed diagnostic and reweighting follow-up is described in
-[FAIRNESS_FOLLOWUP.md](FAIRNESS_FOLLOWUP.md). Open
-`notebooks/fairness_followup.ipynb` for saved plots and tables, or run
-`python -m src.fairness_followup` after building the baseline artifacts.
+Open the [follow-up notebook](notebooks/fairness_followup.ipynb) for saved plots
+and tables, or run `python -m src.fairness_followup` after building the baseline artifacts.
 
 Run the comparison against the saved raw training and validation splits:
 
