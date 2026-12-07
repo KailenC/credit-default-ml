@@ -89,6 +89,10 @@ and run the setup cell and the **Basic fairness audit** section. It uses the
 checked-in validation predictions and reports false-positive and false-negative
 rates, group counts, and gaps at the saved cutoff.
 
+The original threshold-only audit used the partner's saved predictions. Its
+results are preserved in the [original findings memo in Git history](https://github.com/KailenC/credit-default-ml/blob/3e3ad27e468a6b49aa45d80f3456455ae93950be/FAIRNESS_FINDINGS.md).
+The notebook audits the newer random forest without demographic inputs.
+
 ## Improve models after the fairness audit
 
 See [FAIRNESS_POLICY.md](FAIRNESS_POLICY.md) for proposed project acceptance
