@@ -1,7 +1,7 @@
 # Credit Default ML Project
 
-The notebook trains one random forest to predict next-month credit-card default
-and audits its validation predictions across demographic groups.
+The submission notebook compares four model families for next-month credit-card
+default, then audits and explains a fixed financial-only random forest.
 
 ## Run the notebook
 
@@ -10,10 +10,11 @@ and audits its validation predictions across demographic groups.
 2. Run `jupyter lab` from the repository root.
 3. Open [model_improvement.ipynb](notebooks/model_improvement.ipynb) and run all cells.
 
-The notebook uses the checked-in training and validation splits. It keeps the
-existing model settings and cutoff fixed and reports overall error rates,
-subgroup counts, and gaps. See [the fairness audit](FAIRNESS_AUDIT.md) for
-the results and their limitations.
+The notebook uses the checked-in training and validation splits. It runs
+five-fold training cross-validation, compares validation metrics, reports
+subgroup error rates at the existing audit cutoff, and shows which financial
+features matter most to that same model. See [the fairness audit](FAIRNESS_AUDIT.md)
+for the audit results and their limitations.
 
 Kailen's [modeling notebook](notebooks/models_and_interp.ipynb) uses the
 original dataset at `data/train.csv` and contains the model comparisons and tuning workflow.
