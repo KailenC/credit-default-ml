@@ -82,6 +82,13 @@ These features are already imputed, encoded, and scaled. For cross-validation,
 use `X_train_raw.csv` with `build_preprocessor()` in a model pipeline instead.
 Leave the test split for final evaluation after model selection.
 
+## Run the basic fairness audit
+
+Open the [model improvement notebook](notebooks/model_improvement.ipynb#Basic-fairness-audit)
+and run the setup cell and the **Basic fairness audit** section. It uses the
+checked-in validation predictions and reports false-positive and false-negative
+rates, group counts, and gaps at the saved cutoff.
+
 ## Improve models after the fairness audit
 
 See [FAIRNESS_POLICY.md](FAIRNESS_POLICY.md) for proposed project acceptance
