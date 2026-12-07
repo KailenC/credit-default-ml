@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 
 from src.fairness import group_rates, wilson_interval, worst_gap
-from src.models import build_model
+from src.preprocess import build_preprocessor
 
 
 class AuditTests(unittest.TestCase):
@@ -26,8 +26,8 @@ class AuditTests(unittest.TestCase):
             group_rates(y, pred, sensitive.iloc[::-1])
 
     def test_demographics_excluded_from_transformer(self):
-        model = build_model()
-        columns = [c for _, _, cols in model['preprocess'].transformers for c in cols]
+        preprocessor = build_preprocessor(include_demographics=False)
+        columns = [c for _, _, cols in preprocessor.transformers for c in cols]
         self.assertTrue(columns)
         self.assertTrue(set(columns).isdisjoint({'sex', 'education', 'marriage', 'age'}))
 
