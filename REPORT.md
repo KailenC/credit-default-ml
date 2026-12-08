@@ -25,6 +25,8 @@ The missed-default rate varied across groups. Among the sex-by-age groups that m
 - After finding that random forest was the best model from the validation set, I froze the model, and ran the final tests
 - The results for the test set are as follows: 0.7711 ROC-AUC,  0.5198 Avg Precision, recall was about 60.2% meaning it caught 100 out of 166 defaults, and 45.5% precision meaning it made 121 false positives out of 584 non defaulters
 - The ROC-AUC in the test of 0.7711 is nearly the same as the validation step of 0.771
+- There are some false negatives (66 missed defaults): This comes from people who had paid their dues on time the last few months having a low risk for the model, so a sudden change in payments causes a miss
+- And some false positives (121 false alarms): customers that had paid their dues late in the last few months and then started paying on time where sill flagged as defaulters
 
 
 ## Conclusion + Evaluation - David
