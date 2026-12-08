@@ -38,4 +38,4 @@ The fairness analysis showed that evaluating overall performance alone is insuff
 
 ## AI Disclosure
 - Kailen: I used claude code to generate some code in the [data insights notebook](notebooks/data_insights.ipynb) but that notebook is only relevant for looking deeper into the dataset not the core pipeline. I also used claude code for function signatures and bug fixes in the [models.py](src/models.py) and the [models_and_interp](notebooks/models_and_interp.ipynb) files. No AI was used for the report.
-- David: 
+- David: I used ChatGPT/Codex to help understand and document preprocessing, generate a script to automate the preprocessing, generate and run fairness-audit and threshold-comparison code. AI did not retrain the models or perform the final test evaluation. AI was not used on this report.
