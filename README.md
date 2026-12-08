@@ -31,3 +31,7 @@ writes stratified splits. The submission notebook leaves the test split reserved
 for final evaluation.
 
 Run the audit checks with `python -m unittest discover -s tests -v`.
+
+## Report
+
+[Read the Report](REPORT.md)
